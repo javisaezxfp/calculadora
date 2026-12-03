@@ -1,0 +1,3 @@
+Javier Sáez:
+clono el repositorio
+creo la rama "ramaA"
